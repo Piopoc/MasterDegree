@@ -347,6 +347,7 @@ The raw is an OCR'd slide export; fixed silently in the formulas above:
 
 ## Related
 
+- [[Differential Privacy Mechanisms - Explained]] - intuition-first companion: step-by-step numerical examples, mechanism decision guide, self-check questions
 - [[Differential Privacy Foundations]] - Part I: definition, privacy loss, composition, group privacy, post-processing that these mechanisms instantiate
 - [[Recommender Systems]] - the similarity-group recommendation setting of the sparse vector example and DP popularity counts
 - [[Macrodata Protection]] - count and frequency tables, the classical (non-DP) counterpart of histogram queries
