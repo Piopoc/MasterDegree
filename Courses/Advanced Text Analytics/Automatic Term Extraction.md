@@ -317,6 +317,7 @@ The DETECH 2026 proceedings (CEUR-WS Vol. 4215) already span this whole range: r
 - [[Biomedical Named Entity Recognition and Concept Normalization]] - same candidate generation vs ranking split
 - [[TF-IDF and Static Embeddings]] - TF-IDF and association strength
 - [[Information Retrieval Foundations]] - cross-course bridge ([[Privacy Preserving Information Access]]): TF-IDF and ranked-list evaluation
+- [[Low-Resource Information Extraction]] - Lecture 16: knowledge resources as noisy supervision for legal entity typing
 
 ## Sources
 

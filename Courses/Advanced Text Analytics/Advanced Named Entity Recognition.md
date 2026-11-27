@@ -141,6 +141,7 @@ The Transformer representation engine stays effective across all paradigms. The 
 - [[Supervised Named Entity Recognition - Notebook]] - Lecture 11a: the token-level BIO formulation this lecture relaxes
 - [[spaCy Toy NER - Notebook]] - Lecture 11b: the transition-based spaCy `ner` this lecture replaces with `SpanCategorizer`
 - [[Advanced Named Entity Recognition - Notebook]] - companion walkthroughs for both L12 notebooks
+- [[Low-Resource Information Extraction]] - Lecture 16: span classification under weak supervision, where a missing `NONE` source breaks the end model
 
 ## Sources
 

@@ -248,6 +248,7 @@ A flat list of spans cannot answer a join across case law, legislation and vocab
 - [[OWL SKOS Punning Football Ontology]] - cross-course bridge ([[Graph Databases]]): canonical OWL and SKOS modeling
 - [[Linked Open Data]] - cross-course bridge: persistent URIs and vocabulary reuse
 - [[Automatic Term Extraction]] - Lecture 15: from legal NER (entities, references) to legal ATE (concept-bearing terms), EuroVoc as ranking evidence
+- [[Low-Resource Information Extraction]] - Lecture 16: the same legal rules, gazetteers and registries recycled as weak supervision sources
 
 ## Sources
 

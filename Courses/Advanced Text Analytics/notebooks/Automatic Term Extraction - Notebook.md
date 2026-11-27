@@ -355,6 +355,7 @@ candidate_freq (Counter)                     |
 - [[TF-IDF and Static Embeddings - Notebook]] - `TfidfVectorizer` and cosine similarity basics
 - [[Advanced Named Entity Recognition - Notebook]] - span candidates and threshold sweeps
 - [[Advanced Text Analytics]] - course hub
+- [[Low-Resource Information Extraction - Notebook]] - Lecture 16: same GDPR domain, weak supervision + active learning
 
 ## Sources
 

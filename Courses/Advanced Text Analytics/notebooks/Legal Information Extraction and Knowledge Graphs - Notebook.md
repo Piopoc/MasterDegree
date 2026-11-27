@@ -660,6 +660,7 @@ Each step moves from surface to meaning and adds legally **contestable interpret
 - [[Automatic Term Extraction - Notebook]] - Lecture 15: same GDPR domain, statistical term extraction pipeline
 - [[RDF Data Model]] - cross-course bridge ([[Graph Databases]]): triples, Turtle, SPARQL
 - [[Advanced Text Analytics]] - course hub
+- [[Low-Resource Information Extraction - Notebook]] - Lecture 16: legal entity classes labeled by LFs, majority vote and active learning
 
 ## Sources
 
