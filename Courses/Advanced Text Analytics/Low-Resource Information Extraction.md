@@ -377,6 +377,7 @@ Where `raw/ATA_L16.md` (theory) and the notebook analysis report disagree, the r
 - [[Advanced Named Entity Recognition]] - span classification and the structural `NONE` imbalance
 - [[Knowledge Resources for Text Analytics]] - gazetteers, terminologies, KBs as supervision inventory
 - [[Annotation and Evaluation of Information Extraction]] - P/R/F1 and macro averaging used to evaluate the end model
+- [[Classical Relation Extraction]] - Lecture 17: rules, KB distant labels, weak supervision and active learning applied to relation pairs
 
 ## Sources
 

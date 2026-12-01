@@ -400,6 +400,7 @@ Interesting detail: *Convention* (row 28) is gold `LEGAL_ACT` while *Regulation*
 - [[Advanced Named Entity Recognition - Notebook]] - span classification with logistic regression and the `NONE` imbalance
 - [[TF-IDF and Static Embeddings - Notebook]] - `TfidfVectorizer` basics
 - [[Advanced Text Analytics]] - course hub
+- [[Classical Relation Extraction - Notebook]] - Lecture 17: distant supervision bags, bootstrapping drift and a TF-IDF + logistic regression relation classifier
 
 ## Sources
 

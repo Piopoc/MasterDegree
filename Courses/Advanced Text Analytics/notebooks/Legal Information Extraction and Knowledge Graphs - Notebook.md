@@ -661,6 +661,7 @@ Each step moves from surface to meaning and adds legally **contestable interpret
 - [[RDF Data Model]] - cross-course bridge ([[Graph Databases]]): triples, Turtle, SPARQL
 - [[Advanced Text Analytics]] - course hub
 - [[Low-Resource Information Extraction - Notebook]] - Lecture 16: legal entity classes labeled by LFs, majority vote and active learning
+- [[Classical Relation Extraction - Notebook]] - Lecture 17: automatic extraction of the legal `CITES` edges that were hard-coded in the KG
 
 ## Sources
 

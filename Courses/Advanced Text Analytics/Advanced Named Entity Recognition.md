@@ -142,6 +142,7 @@ The Transformer representation engine stays effective across all paradigms. The 
 - [[spaCy Toy NER - Notebook]] - Lecture 11b: the transition-based spaCy `ner` this lecture replaces with `SpanCategorizer`
 - [[Advanced Named Entity Recognition - Notebook]] - companion walkthroughs for both L12 notebooks
 - [[Low-Resource Information Extraction]] - Lecture 16: span classification under weak supervision, where a missing `NONE` source breaks the end model
+- [[Classical Relation Extraction]] - Lecture 17: the same candidate-enumeration + dominant negative class pattern, applied to ordered mention pairs
 
 ## Sources
 
