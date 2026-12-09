@@ -143,6 +143,7 @@ The Transformer representation engine stays effective across all paradigms. The 
 - [[Advanced Named Entity Recognition - Notebook]] - companion walkthroughs for both L12 notebooks
 - [[Low-Resource Information Extraction]] - Lecture 16: span classification under weak supervision, where a missing `NONE` source breaks the end model
 - [[Classical Relation Extraction]] - Lecture 17: the same candidate-enumeration + dominant negative class pattern, applied to ordered mention pairs
+- [[Transformer and Joint Entity-Relation Extraction]] - Lecture 18: span enumeration and NONE filtering reused as the entity half of span-based joint extraction (SpERT)
 
 ## Sources
 

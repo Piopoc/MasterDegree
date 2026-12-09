@@ -246,6 +246,7 @@ Take-home messages:
 - [[NLP Linguistic Structures and Annotation]] - the annotation layers (POS, morphology, dependencies) that IE labels are built on
 - [[Advanced Text Analytics]] - course hub
 - [[Classical Relation Extraction]] - Lecture 17: tuple-level relation evaluation, direction errors (1 FP + 1 FN) and pipeline error propagation in depth
+- [[Transformer and Joint Entity-Relation Extraction]] - Lecture 18: gold-entity vs end-to-end relation evaluation and strict tuple matching
 
 ## Sources
 

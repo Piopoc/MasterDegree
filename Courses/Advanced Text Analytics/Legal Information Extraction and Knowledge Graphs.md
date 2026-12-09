@@ -250,6 +250,7 @@ A flat list of spans cannot answer a join across case law, legislation and vocab
 - [[Automatic Term Extraction]] - Lecture 15: from legal NER (entities, references) to legal ATE (concept-bearing terms), EuroVoc as ranking evidence
 - [[Low-Resource Information Extraction]] - Lecture 16: the same legal rules, gazetteers and registries recycled as weak supervision sources
 - [[Classical Relation Extraction]] - Lecture 17: relation extraction populates the `interprets` / `cites` / `part of` edges this lecture asserted by hand
+- [[Transformer and Joint Entity-Relation Extraction]] - Lecture 18: Transformer and joint models for the legal schema (`INTERPRETS`, `IS_PART_OF`, `AMENDS`, `CITES`)
 
 ## Sources
 

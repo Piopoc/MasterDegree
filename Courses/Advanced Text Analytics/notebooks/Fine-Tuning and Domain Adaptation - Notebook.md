@@ -399,6 +399,7 @@ Recurring patterns across both:
 - [[Fine-Tuning and Domain Adaptation]] - parent theory note (adaptation lifecycle, setup dimensions, task heads, PEFT/LoRA)
 - [[Transformers and Contextual Representations]] - Lecture 9: the pretrained architecture, causal vs bidirectional masking, static vs contextual embeddings that L10b builds on
 - [[Advanced Text Analytics]] - course hub
+- [[Transformer and Joint Entity-Relation Extraction - Notebook]] - Lecture 18: the real `zero_grad -> backward -> step` loop, full vs head-only parameter counts
 
 ## Sources
 

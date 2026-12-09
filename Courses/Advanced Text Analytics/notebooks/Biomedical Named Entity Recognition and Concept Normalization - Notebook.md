@@ -265,6 +265,7 @@ Read the main notebook first: it defines the terminology, the evaluation protoco
 - [[Advanced Named Entity Recognition]] - Lecture 12: span-based NER feeding the normalization stage
 - [[Knowledge Resources for Text Analytics]] - Lecture 2: terminologies, ontologies, mention recognition vs concept normalization
 - [[Advanced Text Analytics]] - course hub
+- [[Biomedical Relation and Event Extraction - Notebook]] - Lecture 19: schema-pruned biomedical pairs, concept-level tuples and BiomedBERT relation fine-tuning
 
 ## Sources
 

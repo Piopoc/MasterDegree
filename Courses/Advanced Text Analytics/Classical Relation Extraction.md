@@ -454,6 +454,7 @@ Legal citation language is formulaic (*cites*, *refers to*, *pursuant to*, *as a
 - [[Classical Relation Extraction - Notebook]] - companion walkthrough of both L17 notebooks (CITES pipeline and Chapter 20 experiments)
 - [[Knowledge Resources for Text Analytics]] - KBs and knowledge graphs as the target (and distant source) of extracted relations
 - [[Fine-Tuning and Domain Adaptation]] - classification heads on contextual encoders, the representation Lecture 18 uses for RE
+- [[Transformer and Joint Entity-Relation Extraction]] - Lecture 18: entity markers feed a fine-tuned Transformer; pipeline vs joint and end-to-end evaluation in depth
 - [[RDF Data Model]] - cross-course bridge ([[Graph Databases]]): relation tuples as RDF triples
 
 ## Sources

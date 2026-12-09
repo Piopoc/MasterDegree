@@ -141,6 +141,8 @@ Domain adaptation, full fine-tuning, and PEFT are **not mutually exclusive choic
 - [[Advanced Text Analytics]] - course hub
 - [[Transformers and Contextual Representations]] - Lecture 9: the pretrained models, contextual token representations, and the instruction tuning/alignment treatment that this lecture's adaptation machinery extends
 - [[Annotation and Evaluation of Information Extraction]] - the BIO-style token labels produced by the NER task head and how the resulting pipeline is evaluated
+- [[Transformer and Joint Entity-Relation Extraction]] - Lecture 18: full fine-tuning of a sequence-classification head over marker-augmented input for relation classification
+- [[Biomedical Relation and Event Extraction]] - Lecture 19: domain-adaptive pretraining taken to BioBERT (continued) and BiomedBERT (from scratch, in-domain vocabulary)
 
 ## Sources
 

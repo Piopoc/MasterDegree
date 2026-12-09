@@ -514,6 +514,7 @@ For *"Rule A cites Rule B and discusses Rule C"*:
 - [[Legal Information Extraction and Knowledge Graphs - Notebook]] - Lecture 14: legal mentions and the hand-asserted `ex:interprets` edges
 - [[Advanced Named Entity Recognition - Notebook]] - candidate enumeration and logistic regression for spans, the NER analogue of pair classification
 - [[TF-IDF and Static Embeddings - Notebook]] - `TfidfVectorizer` basics
+- [[Transformer and Joint Entity-Relation Extraction - Notebook]] - Lecture 18: the same marked-pair idea with DistilBERT fine-tuning and a toy joint model
 - [[Advanced Text Analytics]] - course hub
 
 ## Sources
