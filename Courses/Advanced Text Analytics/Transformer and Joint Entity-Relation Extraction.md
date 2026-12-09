@@ -35,7 +35,7 @@ Study note for the [[Advanced Text Analytics]] course (Lecture 18, *Relation Ext
 - gold-entity vs predicted-entity **evaluation**, strict tuple matching, document-level RE (DyGIE++) and an error taxonomy;
 - architecture selection and a four-step experimental progression.
 
-Created 2026-12-09 from the L18 slide deck, with worked numbers recomputed by hand. The Source Reconciliation section flags a DyGIE vs DyGIE++ citation mismatch in another note. Runnable walkthroughs: [[Transformer and Joint Entity-Relation Extraction - Notebook]]. Lecture 19 carries the same machinery into the biomedical domain.
+Created 2026-12-09 from the L18 slide deck, with worked numbers recomputed by hand. The Source Reconciliation section records a DyGIE vs DyGIE++ citation mismatch found in the L12 notes (since corrected). Runnable walkthroughs: [[Transformer and Joint Entity-Relation Extraction - Notebook]]. Lecture 19 carries the same machinery into the biomedical domain.
 
 ## 1. From Lecture 17 to Lecture 18
 
@@ -404,7 +404,7 @@ This progression tells you whether gains come from a better relation representat
 |---|---|
 | The deck has 26 pages but the slide numbers run to 27 (no slide 26 is printed) | numbering gap only, no missing content: the last slide is the summary "What should you retain?" |
 | Slide 5 citation reads *"Matching the Blanks: Distributional Similarity for Relation Learnin"* (truncated) | full title: *Matching the Blanks: Distributional Similarity for Relation Learning* (Baldini Soares et al., ACL 2019) |
-| Slide 21 attributes **DyGIE++** to Wadden et al., EMNLP 2019 (ACL Anthology D19-1585) | correct. The Sources footer of [[Advanced Named Entity Recognition]] lists *"Luan et al. (2019) ... Dynamic Span Graphs (DyGIE++)"*, which **conflates two papers**: Luan et al. (NAACL 2019) is the original **DyGIE**, and DyGIE++ is Wadden et al. (EMNLP-IJCNLP 2019). Left unchanged there pending user approval |
+| Slide 21 attributes **DyGIE++** to Wadden et al., EMNLP 2019 (ACL Anthology D19-1585) | correct. The Sources footer of [[Advanced Named Entity Recognition]] lists *"Luan et al. (2019) ... Dynamic Span Graphs (DyGIE++)"*, which **conflated two papers**: Luan et al. (NAACL 2019) is the original **DyGIE**, and DyGIE++ is Wadden et al. (EMNLP-IJCNLP 2019). The conflation originates in the L12 raw notebook explanation; corrected on 2026-12-09 (user-approved) in that note and in its notebook companion |
 | Section 3.4 (start-marker variant best), SpERT internals in 7.2, SEO/EPO in Section 8, TPLinker link types in Section 9, strict vs boundaries in 11.1 | added from the cited papers beyond the slide text; marked (high) |
 
 ## 17. Cheat Sheet

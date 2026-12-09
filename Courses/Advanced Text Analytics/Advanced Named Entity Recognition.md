@@ -148,7 +148,8 @@ The Transformer representation engine stays effective across all paradigms. The 
 ## Sources
 
 - [[ATA_L12]] (AY 2026/2027)
-- Luan et al. (2019). *A General Framework for Information Extraction using Dynamic Span Graphs (DyGIE++)* (EMNLP-IJCNLP) - cited via the ATA_L12 source above
+- Luan, Y., et al. (2019). *A General Framework for Information Extraction using Dynamic Span Graphs* - **DyGIE** (NAACL) - cited via the ATA_L12 source above, which conflates it with DyGIE++ (corrected 2026-12-09)
+- Wadden, D., Wennberg, U., Luan, Y., & Hajishirzi, H. (2019). *Entity, Relation, and Event Extraction with Contextualized Span Representations* - **DyGIE++** (EMNLP-IJCNLP) - the paper the source's "DyGIE++ / EMNLP-IJCNLP" label actually refers to (corrected 2026-12-09)
 - Zaratiana et al. (2024). *GLiNER: Generalist Model for Named Entity Recognition using Bidirectional Transformer* (NAACL) - cited via the ATA_L12 source above
 - Zhou et al. (2024). *UniversalNER: Targeted Distillation from Large Language Models for Open Named Entity Recognition* (ICLR) - cited via the ATA_L12 source above
 - Cocchieri et al. (2025). *ZeroNER: Fueling Zero-Shot Named Entity Recognition via Entity Type Descriptions* (Findings of ACL) - cited via the ATA_L12 source above

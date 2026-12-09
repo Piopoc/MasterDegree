@@ -1,0 +1,157 @@
+{
+  "Advanced Named Entity Recognition.md": {
+    "mtime": 1796816524.925051,
+    "ast_hash": "0a96f32c34ad053bd9d66b83004f6ebe",
+    "semantic_hash": "0a96f32c34ad053bd9d66b83004f6ebe"
+  },
+  "Advanced Text Analytics.md": {
+    "mtime": 1796816429.8821366,
+    "ast_hash": "186c2517d9158d4e67243ac67b57324d",
+    "semantic_hash": "186c2517d9158d4e67243ac67b57324d"
+  },
+  "Annotation and Evaluation of Information Extraction.md": {
+    "mtime": 1796816429.8842118,
+    "ast_hash": "2d4856170532b5022c88a54259e5409a",
+    "semantic_hash": "2d4856170532b5022c88a54259e5409a"
+  },
+  "Automatic Term Extraction.md": {
+    "mtime": 1795772631.3179443,
+    "ast_hash": "8ab9ee52fbac79db16b4eec7bd7b2504",
+    "semantic_hash": "8ab9ee52fbac79db16b4eec7bd7b2504"
+  },
+  "Biomedical Named Entity Recognition and Concept Normalization.md": {
+    "mtime": 1796816429.8847873,
+    "ast_hash": "bb09062e2547b14ac4aa1cd71ea44daa",
+    "semantic_hash": "bb09062e2547b14ac4aa1cd71ea44daa"
+  },
+  "Biomedical Relation and Event Extraction.md": {
+    "mtime": 1796816267.6864774,
+    "ast_hash": "2a85a5a9f40b6493e25569dbe63bef47",
+    "semantic_hash": "2a85a5a9f40b6493e25569dbe63bef47"
+  },
+  "Classical Relation Extraction.md": {
+    "mtime": 1796816429.8824725,
+    "ast_hash": "fd9245fb0be025c5d15f44b9b02f4215",
+    "semantic_hash": "fd9245fb0be025c5d15f44b9b02f4215"
+  },
+  "Fine-Tuning and Domain Adaptation.md": {
+    "mtime": 1796816429.8833048,
+    "ast_hash": "c751a873bd6f25083d1172c1aeba61a1",
+    "semantic_hash": "c751a873bd6f25083d1172c1aeba61a1"
+  },
+  "Knowledge Resources for Text Analytics.md": {
+    "mtime": 1793188968.5022833,
+    "ast_hash": "aa08f70582d4e99ffaa0d057f6e494c8",
+    "semantic_hash": "aa08f70582d4e99ffaa0d057f6e494c8"
+  },
+  "Legal Information Extraction and Knowledge Graphs.md": {
+    "mtime": 1796816429.884505,
+    "ast_hash": "f31a34cfc7a9b46564fe553a827bea83",
+    "semantic_hash": "f31a34cfc7a9b46564fe553a827bea83"
+  },
+  "Low-Resource Information Extraction.md": {
+    "mtime": 1796113057.5739412,
+    "ast_hash": "05bdf9c533763e27f34978629798f40a",
+    "semantic_hash": "05bdf9c533763e27f34978629798f40a"
+  },
+  "NLP Linguistic Structures and Annotation.md": {
+    "mtime": 1792078486.9976654,
+    "ast_hash": "4f2b3c4e8f0b15731804a134baea445f",
+    "semantic_hash": "4f2b3c4e8f0b15731804a134baea445f"
+  },
+  "Recurrent Neural Networks and LSTMs.md": {
+    "mtime": 1793189673.3718255,
+    "ast_hash": "896c9a3f46b2e9b7e7e95c6aacacd8f9",
+    "semantic_hash": "896c9a3f46b2e9b7e7e95c6aacacd8f9"
+  },
+  "TF-IDF and Static Embeddings.md": {
+    "mtime": 1793189283.2142286,
+    "ast_hash": "cfb7b1e977706b81acd2dbb0f483b13a",
+    "semantic_hash": "cfb7b1e977706b81acd2dbb0f483b13a"
+  },
+  "Transformer and Joint Entity-Relation Extraction.md": {
+    "mtime": 1796816524.9272504,
+    "ast_hash": "072b040235801396e3b09e0d4916682a",
+    "semantic_hash": "072b040235801396e3b09e0d4916682a"
+  },
+  "Transformers and Contextual Representations.md": {
+    "mtime": 1793189719.9525387,
+    "ast_hash": "665e2af48c7f34e642979161ed2e89b3",
+    "semantic_hash": "665e2af48c7f34e642979161ed2e89b3"
+  },
+  "notebooks/Advanced Named Entity Recognition - Notebook.md": {
+    "mtime": 1796816524.925762,
+    "ast_hash": "90b6c40928bab9007e5dce356b6c1dc7",
+    "semantic_hash": "90b6c40928bab9007e5dce356b6c1dc7"
+  },
+  "notebooks/Automatic Term Extraction - Notebook.md": {
+    "mtime": 1795772631.3202052,
+    "ast_hash": "3af3d54d78998d975c20c418d04db0a7",
+    "semantic_hash": "3af3d54d78998d975c20c418d04db0a7"
+  },
+  "notebooks/Biomedical Named Entity Recognition and Concept Normalization - Notebook.md": {
+    "mtime": 1796816429.8850946,
+    "ast_hash": "5f44ea585908de687f0503def808b40d",
+    "semantic_hash": "5f44ea585908de687f0503def808b40d"
+  },
+  "notebooks/Biomedical Relation and Event Extraction - Notebook.md": {
+    "mtime": 1796816442.5845277,
+    "ast_hash": "001372d566fa1f4485db626b47463a48",
+    "semantic_hash": "001372d566fa1f4485db626b47463a48"
+  },
+  "notebooks/Classical Relation Extraction - Notebook.md": {
+    "mtime": 1796816429.8829517,
+    "ast_hash": "48f520eed0a3bca0803e825c6fb5e16c",
+    "semantic_hash": "48f520eed0a3bca0803e825c6fb5e16c"
+  },
+  "notebooks/Fine-Tuning and Domain Adaptation - Notebook.md": {
+    "mtime": 1796816429.8835704,
+    "ast_hash": "b7fc7c9e7783289c6bedddfc64941786",
+    "semantic_hash": "b7fc7c9e7783289c6bedddfc64941786"
+  },
+  "notebooks/Knowledge Resources for Text Analytics - Notebook.md": {
+    "mtime": 1793188904.9917107,
+    "ast_hash": "094d95a42c0cd25b339d9e4387c6de9e",
+    "semantic_hash": "094d95a42c0cd25b339d9e4387c6de9e"
+  },
+  "notebooks/Legal Information Extraction and Knowledge Graphs - Notebook.md": {
+    "mtime": 1796113057.5772705,
+    "ast_hash": "2873f073ebf2c504b009e3671c575d3b",
+    "semantic_hash": "2873f073ebf2c504b009e3671c575d3b"
+  },
+  "notebooks/Low-Resource Information Extraction - Notebook.md": {
+    "mtime": 1796113057.5763097,
+    "ast_hash": "99f73a42c6189e718bc082661dc178a0",
+    "semantic_hash": "99f73a42c6189e718bc082661dc178a0"
+  },
+  "notebooks/Recurrent Neural Networks and LSTMs - Notebook.md": {
+    "mtime": 1793189508.5732486,
+    "ast_hash": "04eb76b37cb7d54c58e5094d676aaf6d",
+    "semantic_hash": "04eb76b37cb7d54c58e5094d676aaf6d"
+  },
+  "notebooks/Supervised Named Entity Recognition - Notebook.md": {
+    "mtime": 1794331649.972568,
+    "ast_hash": "8b033e5ae3b176055c70592bf4b98309",
+    "semantic_hash": "8b033e5ae3b176055c70592bf4b98309"
+  },
+  "notebooks/TF-IDF and Static Embeddings - Notebook.md": {
+    "mtime": 1793189041.4274087,
+    "ast_hash": "5023cc52d0917458f65abbaed4d99208",
+    "semantic_hash": "5023cc52d0917458f65abbaed4d99208"
+  },
+  "notebooks/Transformer and Joint Entity-Relation Extraction - Notebook.md": {
+    "mtime": 1796816158.244473,
+    "ast_hash": "874cc5d18a1d1f9901d519403de380a4",
+    "semantic_hash": "874cc5d18a1d1f9901d519403de380a4"
+  },
+  "notebooks/Transformers and Contextual Representations - Notebook.md": {
+    "mtime": 1793190157.6815305,
+    "ast_hash": "22a96a77dd790cd72413ce1dce7ebf33",
+    "semantic_hash": "22a96a77dd790cd72413ce1dce7ebf33"
+  },
+  "notebooks/spaCy Toy NER - Notebook.md": {
+    "mtime": 1794331649.972568,
+    "ast_hash": "dac104ebaaba8bfd4b43f72861645a66",
+    "semantic_hash": "dac104ebaaba8bfd4b43f72861645a66"
+  }
+}
