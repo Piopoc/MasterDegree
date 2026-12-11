@@ -267,6 +267,7 @@ A tighter $t$ means stronger protection but exponentially harder computation - t
 - [[Macrodata Protection]] - aggregate-level protection
 - [[Privacy Evaluation Metrics]] - measuring the utility cost
 - [[Differential Privacy Foundations]] - mechanism-level alternative immune to background-knowledge attacks
+- [[Geographic Masking]] - spatial k-anonymity: the same $1/k$ guarantee measured on displaced point locations (kNN variant)
 
 ## Sources
 

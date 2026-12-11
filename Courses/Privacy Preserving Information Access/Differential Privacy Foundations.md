@@ -370,6 +370,7 @@ Slide typos fixed in the formulas above (the raw is an OCR'd PDF export):
 - [[Microdata Masking and Synthetic Data]] - perturbative masking, including randomized response
 - [[Privacy Evaluation Metrics]] - the privacy/utility trade-off that $\varepsilon$ parameterizes
 - [[Recommender Systems]] - popularity counts as a DP-friendly release
+- [[Geographic Masking]] - metric DP ($\varepsilon d_W$-privacy), a distance-aware relaxation of this definition for location data
 
 ## Sources
 

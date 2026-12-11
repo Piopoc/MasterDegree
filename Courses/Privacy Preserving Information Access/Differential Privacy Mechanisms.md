@@ -352,6 +352,7 @@ The raw is an OCR'd slide export; fixed silently in the formulas above:
 - [[Recommender Systems]] - the similarity-group recommendation setting of the sparse vector example and DP popularity counts
 - [[Macrodata Protection]] - count and frequency tables, the classical (non-DP) counterpart of histogram queries
 - [[Privacy Evaluation Metrics]] - the privacy-utility trade-off measured by the accuracy bounds here
+- [[Geographic Masking]] - metric DP for locations, instantiated by the exponential mechanism with utility equal to minus the distance
 
 ## Sources
 
